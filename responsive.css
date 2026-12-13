@@ -1,0 +1,183 @@
+
+/* =========================================
+   NOVA EDIT AI
+   RESPONSIVE STYLESHEET
+   Version: 1.0
+========================================= */
+
+/* LARGE SCREENS */
+
+@media (min-width: 1400px) {
+
+  .main-area {
+    padding-left: 45px;
+    padding-right: 45px;
+  }
+
+  .quick-actions {
+    gap: 24px;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+}
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1024px) {
+
+  .main-area {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* TABLET PORTRAIT */
+
+@media (max-width: 768px) {
+
+  .sidebar {
+    width: 250px;
+  }
+
+  .main-area {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .quick-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .action-card {
+    min-height: 155px;
+  }
+
+  .topbar {
+    gap: 10px;
+  }
+
+}
+
+/* MOBILE DEVICES */
+
+@media (max-width: 600px) {
+
+  .main-area {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .topbar {
+    min-height: 62px;
+  }
+
+  .page-title {
+    font-size: 16px;
+  }
+
+  .welcome-section h1 {
+    font-size: 26px;
+  }
+
+  .welcome-section p {
+    font-size: 12px;
+  }
+
+  .quick-actions {
+    gap: 12px;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .tool-card {
+    min-height: 105px;
+    padding: 12px;
+  }
+
+  .upload-card {
+    padding: 20px 12px;
+  }
+
+  .ai-workspace {
+    padding: 15px;
+  }
+
+  .editor-placeholder {
+    min-height: 260px;
+  }
+
+}
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 360px) {
+
+  .main-area {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .action-card {
+    padding: 16px;
+  }
+
+  .page-title {
+    font-size: 14px;
+  }
+
+  .profile {
+    width: 32px;
+    height: 32px;
+  }
+
+}
+
+/* LANDSCAPE MOBILE */
+
+@media (max-height: 500px) and (max-width: 900px) {
+
+  .sidebar {
+    overflow-y: auto;
+  }
+
+  .logo {
+    padding-bottom: 12px;
+  }
+
+  .sidebar-label {
+    padding-top: 10px;
+  }
+
+  .topbar {
+    min-height: 55px;
+  }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .action-card,
+  .tool-card,
+  .nav-item,
+  .btn {
+    transition: none;
+  }
+
+}
