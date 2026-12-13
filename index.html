@@ -5,370 +5,346 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#09090f">
-
+  <meta name="description" content="NOVA EDIT AI - Your personal video editing studio.">
   <title>NOVA EDIT AI - Video Studio</title>
-
-  <meta name="description"
-    content="NOVA EDIT AI - Your personal AI powered video editing studio.">
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="responsive.css">
 </head>
 
 <body>
+<div class="app">
 
-  <div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon">N</div>
+      <div>
+        <h2>NOVA <span>EDIT</span></h2>
+        <small>AI VIDEO STUDIO</small>
+      </div>
+    </div>
 
-    <!-- SIDEBAR -->
+    <div class="sidebar-section">
+      <p class="section-label">WORKSPACE</p>
+      <button class="nav-item active" data-page="home">⌂ Home</button>
+      <button class="nav-item" data-page="editor">✂ Video Editor</button>
+      <button class="nav-item" data-page="ai">✦ AI Master Editor</button>
+      <button class="nav-item" data-page="projects">▣ My Projects</button>
+    </div>
 
-    <aside class="sidebar" id="sidebar">
+    <div class="sidebar-section">
+      <p class="section-label">TOOLS</p>
+      <button class="nav-item" data-page="effects">◈ Effects & Filters</button>
+      <button class="nav-item" data-page="audio">♫ Audio Studio</button>
+      <button class="nav-item" data-page="export">⇩ Export Studio</button>
+    </div>
 
-      <div class="brand">
-        <div class="brand-icon">N</div>
+    <div class="sidebar-bottom">
+      <div class="owner-card">
+        <div class="owner-avatar">N</div>
         <div>
-          <h2>NOVA <span>EDIT</span></h2>
-          <small>AI VIDEO STUDIO</small>
+          <strong>Studio Owner</strong>
+          <small>Personal Workspace</small>
         </div>
       </div>
+    </div>
+  </aside>
 
-      <div class="sidebar-section">
-        <p class="section-label">WORKSPACE</p>
+  <main class="main-area">
 
-        <button class="nav-item active" data-page="home">
-          <span>⌂</span> Home
-        </button>
-
-        <button class="nav-item" data-page="editor">
-          <span>✂</span> Video Editor
-        </button>
-
-        <button class="nav-item" data-page="ai">
-          <span>✦</span> AI Master Editor
-        </button>
-
-        <button class="nav-item" data-page="projects">
-          <span>▣</span> My Projects
-        </button>
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <div class="breadcrumb">
+        <span>NOVA EDIT AI</span>
+        <span>/</span>
+        <strong id="pageTitle">Dashboard</strong>
       </div>
-
-      <div class="sidebar-section">
-        <p class="section-label">TOOLS</p>
-
-        <button class="nav-item" data-page="effects">
-          <span>◈</span> Effects & Filters
-        </button>
-
-        <button class="nav-item" data-page="audio">
-          <span>♫</span> Audio Studio
-        </button>
-
-        <button class="nav-item" data-page="export">
-          <span>⇩</span> Export Studio
-        </button>
+      <div class="topbar-right">
+        <div class="ai-status">
+          <span class="status-dot"></span>
+          AI STUDIO
+        </div>
+        <div class="profile">N</div>
       </div>
+    </header>
 
-      <div class="sidebar-bottom">
-        <div class="owner-card">
-          <div class="owner-avatar">N</div>
-          <div>
-            <strong>Studio Owner</strong>
-            <small>Personal Workspace</small>
-          </div>
-        </div>
-      </div>
-
-    </aside>
-
-    <!-- MAIN AREA -->
-
-    <main class="main-area">
-
-      <header class="topbar">
-        <button class="menu-btn" id="menuBtn">☰</button>
-
-        <div class="breadcrumb">
-          <span>NOVA EDIT AI</span>
-          <span>/</span>
-          <strong id="pageTitle">Home Studio</strong>
-        </div>
-
-        <div class="topbar-right">
-          <div class="ai-status">
-            <span class="status-dot"></span>
-            AI STUDIO
-          </div>
-          <div class="profile">N</div>
-        </div>
-      </header>
-
-      <!-- HOME PAGE -->
-
-      <section class="page active" id="home">
-
-        <div class="welcome">
-          <div>
-            <p class="eyebrow">YOUR CREATIVE WORKSPACE</p>
-
-            <h1>Create Something <span>Amazing.</span></h1>
-
-            <p class="welcome-text">
-              Professional editing meets artificial intelligence.
-              Your creativity has no limits.
-            </p>
-          </div>
-
-          <div class="welcome-decoration">✦</div>
-        </div>
-
-        <div class="quick-actions">
-
-          <button class="action-card ai-card" data-page="ai">
-            <div class="action-icon">✦</div>
-            <h3>AI Master Editor</h3>
-            <p>Describe your vision. Let AI create the edit.</p>
-            <span>START AI EDITING →</span>
-          </button>
-
-          <button class="action-card manual-card" data-page="editor">
-            <div class="action-icon">✂</div>
-            <h3>Manual Editor</h3>
-            <p>Take complete control of your editing timeline.</p>
-            <span>OPEN EDITOR →</span>
-          </button>
-
-        </div>
-
-        <div class="section-heading">
-          <div>
-            <h2>Start Creating</h2>
-            <p>Choose your editing workflow.</p>
-          </div>
-        </div>
-
-        <div class="upload-card" id="uploadArea">
-
-          <div class="upload-icon">⇧</div>
-
-          <h2>Upload Your Video</h2>
-
-          <p>
-            Drop your footage here or select a video from your device.
+    <!-- HOME -->
+    <section class="page active" id="home">
+      <div class="welcome">
+        <div>
+          <p class="eyebrow">YOUR CREATIVE WORKSPACE</p>
+          <h1>Create Something <span>Amazing.</span></h1>
+          <p class="welcome-text">
+            Professional editing meets artificial intelligence.
           </p>
+        </div>
+        <div class="welcome-decoration">✦</div>
+      </div>
 
-          <input
-            type="file"
-            id="videoInput"
-            accept="video/*"
-            hidden
-          >
+      <div class="quick-actions">
+        <button class="action-card ai-card" data-page="ai">
+          <div class="action-icon">✦</div>
+          <h3>AI Master Editor</h3>
+          <p>Describe your vision. Let AI create the edit.</p>
+          <span>START AI EDITING →</span>
+        </button>
 
-          <button class="primary-btn" id="uploadBtn">
-            Choose Video
-          </button>
+        <button class="action-card manual-card" data-page="editor">
+          <div class="action-icon">✂</div>
+          <h3>Manual Editor</h3>
+          <p>Take control of your editing timeline.</p>
+          <span>OPEN EDITOR →</span>
+        </button>
+      </div>
 
-          <small>MP4, MOV, WEBM · Local video selection</small>
+      <div class="upload-card" id="uploadArea">
+        <div class="upload-icon">⇧</div>
+        <h2>Upload Your Video</h2>
+        <p>Select a video from your device.</p>
 
-          <p id="uploadStatus" class="upload-status">
-            No video selected.
-          </p>
+        <input type="file" id="videoInput" accept="video/*" hidden>
 
+        <button class="primary-btn" id="uploadBtn">
+          Choose Video
+        </button>
+
+        <small>MP4, MOV, WEBM · Local video selection</small>
+        <p id="uploadStatus" class="upload-status">
+          No video selected.
+        </p>
+      </div>
+
+      <div class="section-heading">
+        <div>
+          <h2>Creative Tools</h2>
+          <p>Your editing toolkit.</p>
+        </div>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-card">
+          <span>◈</span>
+          <h3>Effects</h3>
+          <p>Visual effects and filters</p>
+        </div>
+        <div class="tool-card">
+          <span>♫</span>
+          <h3>Audio</h3>
+          <p>Music and sound design</p>
+        </div>
+        <div class="tool-card">
+          <span>▤</span>
+          <h3>Subtitles</h3>
+          <p>Text and captions</p>
+        </div>
+        <div class="tool-card">
+          <span>◉</span>
+          <h3>Color Studio</h3>
+          <p>Color grading</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANUAL EDITOR -->
+    <section class="page" id="editor">
+      <div class="page-heading">
+        <p class="eyebrow">MANUAL WORKSPACE</p>
+        <h1>Video <span>Editor</span></h1>
+        <p>Edit your footage with creative control.</p>
+      </div>
+
+      <div class="editor-workspace">
+        <div class="preview-container">
+          <video
+            id="videoPreview"
+            playsinline
+            preload="metadata"
+          ></video>
         </div>
 
-        <div class="section-heading">
-          <div>
-            <h2>Creative Tools</h2>
-            <p>Your professional editing toolkit.</p>
-          </div>
-        </div>
-
-        <div class="tools-grid">
-
-          <div class="tool-card">
-            <span>◈</span>
-            <h3>Effects</h3>
-            <p>Visual effects and filters</p>
-          </div>
-
-          <div class="tool-card">
-            <span>♫</span>
-            <h3>Audio</h3>
-            <p>Music and sound design</p>
-          </div>
-
-          <div class="tool-card">
-            <span>▤</span>
-            <h3>Subtitles</h3>
-            <p>Text and captions</p>
-          </div>
-
-          <div class="tool-card">
-            <span>◉</span>
-            <h3>Color Studio</h3>
-            <p>Professional color grading</p>
-          </div>
-
-        </div>
-
-      </section>
-
-      <!-- EDITOR PAGE -->
-
-      <section class="page" id="editor">
-
-        <div class="page-heading">
-          <p class="eyebrow">MANUAL WORKSPACE</p>
-          <h1>Video <span>Editor</span></h1>
-          <p>Edit your footage with complete creative control.</p>
-        </div>
-
-        <div class="editor-placeholder">
-          <div class="placeholder-icon">✂</div>
-          <h2>Your Editing Studio</h2>
-          <p>Video timeline, tracks and editing controls will be built here.</p>
-          <button class="primary-btn" data-page="home">Upload a Video</button>
-        </div>
-
-      </section>
-
-      <!-- AI PAGE -->
-
-      <section class="page" id="ai">
-
-        <div class="page-heading">
-          <p class="eyebrow">INTELLIGENT EDITING</p>
-          <h1>AI Master <span>Editor</span></h1>
-          <p>Turn your ideas into professional video edits.</p>
-        </div>
-
-        <div class="ai-workspace">
-
-          <div class="ai-icon">✦</div>
-
-          <h2>What should I create for you?</h2>
-
-          <p>Describe your editing vision in simple language.</p>
-
-          <textarea
-            id="aiPrompt"
-            placeholder="Example: Make my gaming video cinematic with smooth transitions, beat sync, dramatic effects and subtitles..."
-          ></textarea>
-
-          <button class="primary-btn" id="generateBtn">
-            ✦ Generate Editing Plan
-          </button>
-
-          <div id="aiResult" class="ai-result">
-            Your AI editing plan will appear here.
+        <div class="editor-controls">
+          <div class="playback-controls">
+            <button id="playBtn" class="primary-btn">Play</button>
+            <span id="currentTime">00:00</span>
+            <input
+              type="range"
+              id="seekBar"
+              min="0"
+              max="100"
+              value="0"
+            >
+            <span id="duration">00:00</span>
           </div>
 
+          <div class="control-group">
+            <label for="volumeControl">Volume</label>
+            <input
+              type="range"
+              id="volumeControl"
+              min="0"
+              max="1"
+              step="0.1"
+              value="1"
+            >
+
+            <label for="speedControl">Speed</label>
+            <select id="speedControl">
+              <option value="0.25">0.25x</option>
+              <option value="0.5">0.5x</option>
+              <option value="0.75">0.75x</option>
+              <option value="1" selected>1x</option>
+              <option value="1.25">1.25x</option>
+              <option value="1.5">1.5x</option>
+              <option value="2">2x</option>
+            </select>
+          </div>
+
+          <div class="trim-controls">
+            <h3>Video Trimming</h3>
+
+            <label for="trimStart">Start (seconds)</label>
+            <input
+              type="number"
+              id="trimStart"
+              min="0"
+              step="0.1"
+              value="0"
+            >
+
+            <label for="trimEnd">End (seconds)</label>
+            <input
+              type="number"
+              id="trimEnd"
+              min="0"
+              step="0.1"
+              value="0"
+            >
+          </div>
         </div>
+      </div>
+    </section>
 
-      </section>
+    <!-- AI EDITOR -->
+    <section class="page" id="ai">
+      <div class="page-heading">
+        <p class="eyebrow">INTELLIGENT EDITING</p>
+        <h1>AI Master <span>Editor</span></h1>
+        <p>Turn your ideas into video editing plans.</p>
+      </div>
 
-      <!-- PROJECTS PAGE -->
+      <div class="ai-workspace">
+        <div class="ai-icon">✦</div>
+        <h2>What should I create for you?</h2>
+        <p>Describe your editing vision.</p>
 
-      <section class="page" id="projects">
+        <textarea
+          id="aiPrompt"
+          placeholder="Example: Make my gaming video cinematic with smooth transitions, beat sync and subtitles..."
+        ></textarea>
 
-        <div class="page-heading">
-          <p class="eyebrow">YOUR WORK</p>
-          <h1>My <span>Projects</span></h1>
-          <p>Your saved editing projects will appear here.</p>
+        <button class="primary-btn" id="generateBtn">
+          ✦ Generate Editing Plan
+        </button>
+
+        <div id="aiResult" class="ai-result">
+          Your AI editing plan will appear here.
         </div>
+      </div>
+    </section>
 
-        <div class="editor-placeholder">
-          <div class="placeholder-icon">▣</div>
-          <h2>No Projects Yet</h2>
-          <p>Start a new project and your workspace will grow here.</p>
-        </div>
+    <!-- PROJECTS -->
+    <section class="page" id="projects">
+      <div class="page-heading">
+        <p class="eyebrow">YOUR WORK</p>
+        <h1>My <span>Projects</span></h1>
+        <p>Your saved projects will appear here.</p>
+      </div>
+      <div class="editor-placeholder">
+        <h2>No Projects Yet</h2>
+        <p>Start a new project.</p>
+      </div>
+    </section>
 
-      </section>
+    <!-- EFFECTS -->
+    <section class="page" id="effects">
+      <div class="page-heading">
+        <p class="eyebrow">VISUAL WORKSPACE</p>
+        <h1>Effects & <span>Filters</span></h1>
+        <p>Visual effects and editing tools.</p>
+      </div>
+      <div class="editor-placeholder">
+        <h2>Effects Studio</h2>
+        <p>Effects and filters workspace.</p>
+      </div>
+    </section>
 
-      <!-- EFFECTS PAGE -->
+    <!-- AUDIO -->
+    <section class="page" id="audio">
+      <div class="page-heading">
+        <p class="eyebrow">SOUND DESIGN</p>
+        <h1>Audio <span>Studio</span></h1>
+        <p>Build the perfect sound for your video.</p>
+      </div>
+      <div class="editor-placeholder">
+        <h2>Audio Workspace</h2>
+        <p>Music and sound effects workspace.</p>
+      </div>
+    </section>
 
-      <section class="page" id="effects">
+    <!-- EXPORT -->
+    <section class="page" id="export">
+      <div class="page-heading">
+        <p class="eyebrow">FINAL OUTPUT</p>
+        <h1>Export <span>Studio</span></h1>
+        <p>Prepare your finished video for export.</p>
+      </div>
+      <div class="editor-placeholder">
+        <h2>Export Workspace</h2>
+        <p>Export settings will appear here.</p>
+      </div>
+    </section>
 
-        <div class="page-heading">
-          <p class="eyebrow">VISUAL WORKSPACE</p>
-          <h1>Effects & <span>Filters</span></h1>
-          <p>Explore your future visual effects workspace.</p>
-        </div>
+    <footer class="footer">
+      NOVA EDIT AI · YOUR PERSONAL CREATIVE STUDIO
+    </footer>
 
-        <div class="editor-placeholder">
-          <div class="placeholder-icon">◈</div>
-          <h2>Effects Studio</h2>
-          <p>Filters, transitions, motion effects and presets will be added here.</p>
-        </div>
+  </main>
+</div>
 
-      </section>
+<!-- APPLICATION SCRIPTS -->
+<script src="settings.js"></script>
+<script src="storage.js"></script>
+<script src="project-manager.js"></script>
+<script src="media.js"></script>
+<script src="timeline.js"></script>
+<script src="history.js"></script>
+<script src="editor.js"></script>
+<script src="preview.js"></script>
+<script src="effects.js"></script>
+<script src="video-filters.js"></script>
+<script src="transitions.js"></script>
+<script src="audio.js"></script>
+<script src="text-tools.js"></script>
+<script src="gemini.js"></script>
+<script src="video-analysis.js"></script>
+<script src="prompt-engine.js"></script>
+<script src="ai-timeline.js"></script>
+<script src="ai-editor.js"></script>
+<script src="ffmpeg-engine.js"></script>
+<script src="render.js"></script>
+<script src="export.js"></script>
+<script src="download-manager.js"></script>
+<script src="keyboard-shortcuts.js"></script>
+<script src="app.js"></script>
 
-      <!-- AUDIO PAGE -->
-
-      <section class="page" id="audio">
-
-        <div class="page-heading">
-          <p class="eyebrow">SOUND DESIGN</p>
-          <h1>Audio <span>Studio</span></h1>
-          <p>Build the perfect sound for your video.</p>
-        </div>
-
-        <div class="editor-placeholder">
-          <div class="placeholder-icon">♫</div>
-          <h2>Audio Workspace</h2>
-          <p>Music, sound effects, voice-over and audio mixing will be added here.</p>
-        </div>
-
-      </section>
-
-      <!-- EXPORT PAGE -->
-
-      <section class="page" id="export">
-
-        <div class="page-heading">
-          <p class="eyebrow">FINAL OUTPUT</p>
-          <h1>Export <span>Studio</span></h1>
-          <p>Prepare your finished video for export.</p>
-        </div>
-
-        <div class="editor-placeholder">
-          <div class="placeholder-icon">⇩</div>
-          <h2>Export Workspace</h2>
-          <p>Resolution, frame rate, quality and MP4 rendering will be added here.</p>
-        </div>
-
-      </section>
-
-      <footer class="footer">
-        NOVA EDIT AI · YOUR PERSONAL CREATIVE STUDIO
-      </footer>
-
-    </main>
-
-  </div>
-
-  <!-- JAVASCRIPT FILES -->
-
-  <script src="settings.js"></script>
-  <script src="storage.js"></script>
-  <script src="project-manager.js"></script>
-  <script src="media.js"></script>
-  <script src="timeline.js"></script>
-  <script src="history.js"></script>
-  <script src="editor.js"></script>
-  <script src="preview.js"></script>
-  <script src="effects.js"></script>
-  <script src="video-filters.js"></script>
-  <script src="transitions.js"></script>
-  <script src="audio.js"></script>
-  <script src="text-tools.js"></script>
-  <script src="gemini.js"></script>
-  <script src="video-analysis.js"></script>
-  <script src="prompt-engine.js"></script>
-  <script src="ai-timeline.js"></script>
-  <script src="ai-editor.js"></script>
-  <script src="ffmpeg-engine.js"></script>
-  <script src="render.js"></script>
-  <script src="export.js"></script>
-  <script src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(error => console.error("Service Worker:", error));
+  });
+}
+</script>
 
 </body>
 </html>
